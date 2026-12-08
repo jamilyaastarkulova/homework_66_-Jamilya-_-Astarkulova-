@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Title</title>
+</head>
+<body>
+<div id="container"></div>
+<script type="application/javascript">
+    let style = ['red', 'blue', 'green', 'orange', 'purple'];
+    let container = document.getElementById('container');
+    for(let i = 1; i < 6; i++) {
+    let Element = document.createElement('div');
+    Element.className = ('element');
+    Element.innerHTML = `Element <span style="color: ${style[i - 1]}">${i}</span>`;
+    container.appendChild(Element);
+    }
+</script>
+</body>
+</html>
